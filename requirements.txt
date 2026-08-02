@@ -1,0 +1,18 @@
+# py -3.14 -m pip install langchain==3.0 or >=3.0
+# py -3.14 -m pip install langchain-community
+# py -3.14 -m pip install langchain-huggingface
+# py -3.14 -m pip install langchain-groq
+# py -3.14 -m pip install pypdf
+# py -3.14 -m pip install transformers
+# py -3.14 -m pip install torch
+
+
+# pip install -r requirements
+
+langchain==3.0 or >=3.0
+langchain-community
+langchain-huggingface
+langchain-groq
+pypdf
+transformers
+torch
